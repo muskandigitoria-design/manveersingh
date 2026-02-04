@@ -1,209 +1,161 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><link rel="icon" type="image/x-icon" href="https://d2543nuuc0wvdg.cloudfront.net/favicon.ico">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Manveer Singh | Finance</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
+<title>landing page</title>
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family:'Inter',sans-serif;
-}
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4ff;
+    margin: 0;
+    padding: 15px;
+    text-align: center;
+    line-height: 1.5;
+    color:#222;
+  }
 
-/* FULL SCREEN WITH GRID BACKGROUND */
-body{
-  height:100vh;
-  overflow:hidden;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:#fff;
-  background:
-    linear-gradient(#0b1220 1px, transparent 1px),
-    linear-gradient(90deg,#0b1220 1px, transparent 1px),
-    radial-gradient(circle at top,#22c55e33,transparent 60%),
-    linear-gradient(135deg,#020617,#020617);
-  background-size:42px 42px,42px 42px,auto,auto;
-}
+  .logo {
+    width: 95px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 12px;
+    transition: transform 0.3s ease;
+  }
 
-/* WRAPPER */
-.wrapper{
-  width:100%;
-  max-width:420px;
-  padding:20px;
-  z-index:2;
-}
+  .logo:hover {
+    transform: scale(1.08);
+  }
 
-/* CARD */
-.card{
-  background:rgba(10,15,30,0.9);
-  backdrop-filter:blur(14px);
-  border-radius:20px;
-  padding:28px 22px;
-  text-align:center;
-  border:1px solid rgba(34,197,94,0.35);
-  box-shadow:
-    0 18px 50px rgba(0,0,0,.85),
-    0 0 35px rgba(34,197,94,.18);
-}
+  h1 {
+    color:#0b5ed7;
+    font-size:1.7rem;
+    margin:8px 0;
+    line-height:1.3;
+    font-weight: 700;
+  }
 
-/* TEXT */
-.small-title{
-  font-size:12px;
-  letter-spacing:1px;
-  opacity:.85;
-}
+  .tagline {
+    font-weight:600;
+    color:#444;
+    margin:5px 0;
+    font-size:1rem;
+  }
 
-.main-title{
-  font-size:22px;
-  font-weight:700;
-  margin:6px 0 10px;
-  color:#bbf7d0;
-}
+  .highlight {
+    color:#28a745;
+    font-weight:bold;
+    font-size:1.05rem;
+    margin:6px 0;
+  }
 
-.badge{
-  display:inline-block;
-  font-size:11px;
-  padding:6px 16px;
-  border-radius:20px;
-  background:linear-gradient(45deg,#22c55e,#4ade80);
-  color:#022c22;
-  font-weight:700;
-  margin-bottom:14px;
-}
+  .community {
+    font-weight:600;
+    font-size:0.95rem;
+    margin:5px 0;
+    color:#555;
+  }
 
-/* PROFILE */
-.profile img{
-  width:140px;
-  height:140px;
-  border-radius:50%;
-  object-fit:cover;
-  border:4px solid #22c55e;
-  margin:14px 0;
-  box-shadow:0 0 28px rgba(34,197,94,.7);
-}
+  ul {
+    list-style:none;
+    padding-left:0;
+    display:inline-block;
+    text-align:left;
+    margin:14px 0;
+    max-width:330px;
+  }
 
-/* CONTENT */
-.tagline{
-  font-size:14px;
-  line-height:1.6;
-  margin:10px 0 12px;
-  color:#e5e7eb;
-}
+  ul li {
+    margin:6px 0;
+    font-size:0.92rem;
+    color:#333;
+    line-height:1.35;
+  }
 
-.points{
-  font-size:13px;
-  line-height:1.7;
-  color:#bbf7d0;
-}
+  .timer {
+    font-size:1.15rem;
+    font-weight:bold;
+    color:red;
+    margin:14px 0;
+  }
 
-/* BUTTON */
-@keyframes pulse{
-  0%{transform:scale(1)}
-  50%{transform:scale(1.08)}
-  100%{transform:scale(1)}
-}
+  .join-btn {
+    background:#0b5ed7;
+    color:#fff;
+    border:none;
+    padding:13px 28px;
+    border-radius:50px;
+    font-size:1rem;
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    margin:14px 0;
+    transition: background 0.3s ease;
+    animation: pulse 1.6s infinite;
+  }
 
-.btn{
-  display:inline-block;
-  margin-top:18px;
-  padding:14px 32px;
-  border-radius:30px;
-  background:linear-gradient(45deg,#22c55e,#4ade80);
-  color:#022c22;
-  font-weight:700;
-  font-size:14px;
-  text-decoration:none;
-  animation:pulse 2.8s infinite;
-  box-shadow:0 0 28px rgba(34,197,94,.85);
-}
+  @keyframes pulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
 
-/* FOOTER */
-.footer{
-  font-size:11px;
-  margin-top:12px;
-  opacity:.85;
-}
+  .join-btn:hover {
+    background:#084298;
+  }
 
-.disclaimer{
-  font-size:10px;
-  margin-top:8px;
-  color:#9ca3af;
-}
+  .footer {
+    margin:12px 0;
+    font-size:.88rem;
+    line-height:1.4;
+  }
 
-/* CREDIT */
-.credit{
-  position:fixed;
-  bottom:10px;
-  width:100%;
-  text-align:center;
-  font-size:13px;
-  font-weight:700;
-  color:#bbf7d0;
-}
-.credit a{
-  color:#4ade80;
-  text-decoration:none;
-}
-.credit a:hover{
-  text-decoration:underline;
-}
+  .footer b { font-weight:700; }
+  .footer a {
+    color:#0b5ed7;
+    text-decoration:none;
+  }
+  .footer a:hover { text-decoration:underline; }
+
+  .disclaimer {
+    margin-top:18px;
+    font-size:0.75rem;
+    color:#666;
+    max-width:620px;
+    margin-left:auto;
+    margin-right:auto;
+    line-height:1.45;
+    padding:0 10px;
+  }
+
+  /* 📱 Responsive Tweaks */
+  @media (max-width:480px) {
+    h1 { font-size:1.45rem; }
+    .highlight { font-size:1rem; }
+    ul li { font-size:0.87rem; }
+    .timer { font-size:1.05rem; }
+    .join-btn { font-size:0.95rem; padding:11px 22px; }
+  }
+
+  /* ⭐ Added Credit Line */
+  .credit {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: #0b5ed7;
+    font-weight: 700;
+    opacity: 0.9;
+  }
+  .credit a {
+    color: #005ad7;
+    text-decoration: none;
+    font-weight: 800;
+  }
+  .credit a:hover { text-decoration: underline; }
+
 </style>
-</head>
 
-<body>
-
-<div class="wrapper">
-  <div class="card">
-
-    <div class="small-title">WELCOME TO</div>
-    <div class="main-title">Manveer Singh | Finance</div>
-
-    <div class="badge">OFFICIAL FINANCE COMMUNITY</div>
-
-    <div class="profile">
-      <a href="https://t.me/+B2JQ5qBz7qBlNzI1">
-        <img src="https://fantasticczone.site/wp-content/uploads/2026/02/maaanveeer.jpg" alt="Manveer Singh Finance">
-      </a>
-    </div>
-
-    <p class="tagline">
-      Smart Financial Insights<br>
-      Built on Discipline & Long-Term Vision
-    </p>
-
-    <p class="points">
-      ✔️ Market education & guidance<br>
-      ✔️ Risk-aware finance mindset
-    </p>
-
-    <a href="https://t.me/+B2JQ5qBz7qBlNzI1" class="btn">
-      JOIN TELEGRAM COMMUNITY
-    </a>
-
-    <p class="footer">
-      Learn • Plan • Grow Financially
-    </p>
-
-    <p class="disclaimer">
-      Disclaimer: Financial markets involve risk. Educational purpose only.
-    </p>
-
-  </div>
-</div>
-
-<!-- CREDIT -->
-<div class="credit">
-  ads managed by 
-  <a href="https://t.me/+TRlJl628l-FkMWE9" target="_blank">
-    @Nexgroww_agency
-  </a>
-</div>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -221,5 +173,61 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=945993881224164&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+
+</head>
+<body>
+
+<a href="https://t.me/+B2JQ5qBz7qBlNzI1">
+  <img src="https://fantasticczone.site/wp-content/uploads/2026/02/maaanveeer.jpg" alt="Profile Logo" class="logo">
+</a>
+
+<h1>Manveer Singh | Finance
+
+</h1>
+<div class="tagline">Dedicated to Learning, Awareness & Smarter Classes</div>
+<div class="community">Join 70,000+ learners who are shaping their journey 🚀</div>
+
+<ul>
+  <li>📊 Learn how markets function in a simple & practical way</li>
+ 
+</ul>
+
+<div class="timer" id="timer">00 Min 05 Sec ⏳ Hurry Up!</div>
+
+<a href="https://t.me/+B2JQ5qBz7qBlNzI1" class="join-btn">🚀 Join Free Learning Group</a>
+
+<div class="footer">
+  If you use <b>Telegram</b>, you can 
+  <a href="https://t.me/+B2JQ5qBz7qBlNzI1">Join Our Group Instantly</a> 😍
+</div>
+
+<div class="disclaimer">
+  <b>Disclaimer:</b> We are not SEBI-registered advisors. All information shared is for educational purposes only...
+</div>
+
+<!-- ⭐ CREDIT LINE -->
+<div class="credit">
+  ads managed by  
+  <a href="https://t.me/+TRlJl628l-FkMWE9" target="_blank">@Nexgroww_agency</a>
+</div>
+
+<script>
+  const timerEl = document.getElementById("timer");
+  let timeLeft = 5;
+  let currentTime = timeLeft * 30;
+
+  const interval = setInterval(() => {
+    let displayTime = Math.ceil(currentTime / 30); 
+    let min = String(Math.floor(displayTime / 60)).padStart(2,'0');
+    let sec = String(displayTime % 60).padStart(2,'0');
+    timerEl.innerHTML = `${min} Min ${sec} Sec ⏳ Hurry Up!`;
+
+    if(currentTime <= 0){
+      clearInterval(interval);
+    }
+ //   currentTime--;
+ //}, 100); 
+</script>
+
 </body>
 </html>
