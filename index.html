@@ -212,22 +212,38 @@ src="https://www.facebook.com/tr?id=945993881224164&ev=PageView&noscript=1"
 </div>
 
 <script>
-  const timerEl = document.getElementById("timer");
-  let timeLeft = 5;
-  let currentTime = timeLeft * 30;
+//  const timerEl = document.getElementById("timer");
+ // let timeLeft = 5;
+//  let currentTime = timeLeft * 30;
 
   const interval = setInterval(() => {
-    let displayTime = Math.ceil(currentTime / 30); 
+ //   let displayTime = Math.ceil(currentTime / 30); 
     let min = String(Math.floor(displayTime / 60)).padStart(2,'0');
     let sec = String(displayTime % 60).padStart(2,'0');
-    timerEl.innerHTML = `${min} Min ${sec} Sec ⏳ Hurry Up!`;
+   // timerEl.innerHTML = `${min} Min ${sec} Sec ⏳ Hurry Up!`;
 
-    if(currentTime <= 0){
+//    if(currentTime <= 0){
       clearInterval(interval);
     }
  //   currentTime--;
  //}, 100); 
 </script>
-
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4128317707432030');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4128317707432030&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </body>
 </html>
